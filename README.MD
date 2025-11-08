@@ -1,3 +1,3 @@
-## Hi, I'm Taegwon kang
+### Hi, I'm Taegwon kang
 
-### Education 
+#### Education 
